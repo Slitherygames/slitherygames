@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Slitherygames</title>
+<meta name="description" content="Slitherygames makes small, strange games that run in your browser. Play Unchess, the chess game where you win by losing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 45 45'%3E%3Crect width='45' height='45' fill='%23111'/%3E%3Cpath fill='%23fff' d='M13 39c0-12 11-12 10-19l-9 7-5-4 8-11 4-3 1-4 4 4c10 4 12 17 8 30z'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=EB+Garamond:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ececea;--card:#fff;--ink:#111}
+@media(prefers-color-scheme:dark){:root{--bg:#0c0c0c;--card:#181818;--ink:#f4f4f4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E");color:var(--ink);font:600 19px/1.5 'EB Garamond',Georgia,serif}
+.wrap{max-width:1000px;margin:auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:6px double var(--ink);padding:18px 0}
+.brand{display:flex;gap:12px;align-items:center;font:900 28px 'Playfair Display',Georgia,serif;color:inherit;text-decoration:none}
+.brand svg{width:50px}
+.top span{font-style:italic}
+.hero{padding:64px 0 24px}
+h1{font:900 clamp(46px,11vw,120px)/.95 'Playfair Display',Georgia,serif;margin:0;letter-spacing:-.02em}
+.hero p{font-size:24px;font-style:italic;max-width:28ch;margin:18px 0 0}
+h2{font:900 15px 'Playfair Display',Georgia,serif;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:6px;margin:50px 0 20px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;margin-bottom:70px}
+.game{display:flex;flex-direction:column;border:3px double var(--ink);background:var(--card);color:inherit;text-decoration:none}
+.logo{background:#111;display:grid;place-items:center;aspect-ratio:4/3}
+.logo svg{width:48%}
+.info{padding:18px 20px 22px}
+.info h3{font:900 36px 'Playfair Display',Georgia,serif;margin:0;letter-spacing:.04em}
+.info p{margin:4px 0 0}
+.play{display:inline-block;margin-top:16px;background:var(--ink);color:var(--card);padding:12px 26px;font:900 17px 'Playfair Display',Georgia,serif;letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--ink)}
+.game:hover .play,.game:focus-visible .play{background:var(--card);color:var(--ink)}
+.game:focus-visible{outline:4px solid var(--ink);outline-offset:4px}
+.soon{border:3px dashed var(--ink);display:grid;place-items:center;text-align:center;padding:30px;min-height:300px;font:900 clamp(28px,5vw,38px)/1.15 'Playfair Display',Georgia,serif;letter-spacing:.06em}
+.soon small{display:block;font:600 18px 'EB Garamond',Georgia,serif;font-style:italic;letter-spacing:0;margin-top:10px}
+footer{border-top:1px solid var(--ink);padding:20px 0 40px;font-size:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+<body>
+<svg width="0" height="0" style="position:absolute"><radialGradient id="sh" cx=".35" cy=".3" r=".75"><stop stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#888" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></svg>
+<div class="wrap">
+<div class="top">
+ <a class="brand" href="index.html"><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M4 24q9-20 18-7t18-9" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><circle cx="42" cy="9" r="3.5" fill="currentColor"/></svg>Slitherygames</a>
+ <span>small games, big grudges</span>
+</div>
+<section class="hero">
+ <h1>Slitherygames</h1>
+ <p>Games that play by their own rules, right in your browser.</p>
+</section>
+<h2>The games</h2>
+<main class="games">
+ <a class="game" href="https://slitherygames.github.io/Unchess/">
+  <div class="logo"><svg viewBox="0 0 45 45" role="img" aria-label="Knight chess piece"><path d="M13 39c0-12 11-12 10-19l-9 7-5-4 8-11 4-3 1-4 4 4c10 4 12 17 8 30z" transform="translate(2 2)" fill="#0008"/><g fill="#fff" stroke="#111" stroke-width="1.5"><path d="M13 39c0-12 11-12 10-19l-9 7-5-4 8-11 4-3 1-4 4 4c10 4 12 17 8 30z"/><rect x="9" y="38" width="27" height="4" rx="2"/></g><path d="M13 39c0-12 11-12 10-19l-9 7-5-4 8-11 4-3 1-4 4 4c10 4 12 17 8 30z" fill="url(#sh)"/><circle cx="25" cy="14" r="1.3" fill="#111"/></svg></div>
+  <div class="info"><h3>UNCHESS</h3><p>Chess turned inside out. You have to capture, and you win by getting checkmated.</p><span class="play">Play Unchess</span></div>
+ </a>
+ <div class="soon"><div>MORE COMING SOON<small>Something else is slithering our way.</small></div></div>
+</main>
+<footer><span>&copy; Slitherygames</span><span>Games run in your browser. Your records stay on your own device.</span></footer>
+</div>
+</body></html>
